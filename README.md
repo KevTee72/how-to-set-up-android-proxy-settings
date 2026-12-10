@@ -254,3 +254,10 @@ MIT
 ---
 
 *This is a personal documentation repo, not an official Proxy-Cheap or Android project. Menu names vary between manufacturers and Android versions, so confirm them on your own device. Steps and scripts use standard Android and proxy configuration and work with any provider that gives you a host, a port, and credentials. Verify gateway addresses and product availability on the live product page before relying on them.*
+
+## Related repositories
+
+- [best-mcp-servers-for-developers](https://github.com/KevTee72/best-mcp-servers-for-developers): Best MCP servers for developers: 48 maintained Model Context Protocol servers for code, browsers, data and cloud, plus configs.
+- [cool-public-apis](https://github.com/KevTee72/cool-public-apis): Cool public APIs you can call right now, free and mostly keyless, each with a live example link and a script that checks they still work.
+- [old-school-hacker-codes](https://github.com/KevTee72/old-school-hacker-codes): Old school hacker codes with sources: phreaking tones, modem AT commands, SysRq, Konami and Doom cheats, hexspeak, Jargon File.
+- [static-residential-proxies](https://github.com/KevTee72/static-residential-proxies): Static residential proxies for developers: verify a fixed ISP IP, pin identities to IPs, cap connections, export inventory by API.
