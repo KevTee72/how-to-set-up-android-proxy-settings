@@ -5,7 +5,7 @@
   </a>
 </p>
 
-Most guides to [Android proxy settings](https://www.proxy-cheap.com/blog/how-to-set-up-android-proxy-settings) show the WiFi form and stop there. That form covers one case: an HTTP proxy with no password, on one network. An Android proxy can sit in five different places on the device, and each place accepts a different mix of protocols and credentials. Picking the wrong one is why a setup that looks correct still sends app traffic straight out.
+Most guides to [Android proxy settings](https://www.proxy-cheap.com/) show the WiFi form and stop there. That form covers one case: an HTTP proxy with no password, on one network. An Android proxy can sit in five different places on the device, and each place accepts a different mix of protocols and credentials. Picking the wrong one is why a setup that looks correct still sends app traffic straight out.
 
 This repo is organized around that choice. The capability matrix comes first, then the exact steps for each of the five places, then SOCKS5, free proxy lists, verification, and fixes. Commands and scripts live in [examples/](examples/). Proxy-Cheap is used as the reference provider because its dashboard hands you the four values every method needs (host, port, protocol, and a username with a password), and the steps work the same with any provider that gives you those.
 
